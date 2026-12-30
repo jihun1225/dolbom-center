@@ -205,8 +205,8 @@ tbody tr:last-child td { font-weight: 400; color: var(--ink-soft); }
 .quick .go-txt b, .quick .go-txt span { display: block; }
 .quick a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .quick span { font-size: .95rem; }
-@media (min-width: 560px) { .quick a.go { grid-column: auto; } }
-@media (min-width: 800px) { .quick { grid-template-columns: repeat(4, 1fr); } .quick a.go { grid-column: span 2; } }
+
+@media (min-width: 800px) { .quick { grid-template-columns: repeat(12, 1fr); } .quick a.go { grid-column: span 4; } .quick a.in { grid-column: span 3; } }
 
 /* 메뉴와 이동 위치 */
 .top { position: sticky; top: 0; z-index: 9; }
