@@ -45,7 +45,6 @@ p { margin: 0 0 1em; }
 .brand { display: flex; align-items: flex-end; gap: .5rem; text-decoration: none; }
 .brand img { width: 72px; }
 .brand span { font-size: .95rem; padding-bottom: .1rem; }
-.top-call { display: none; font-weight: 700; text-decoration: none; font-size: 1.05rem; white-space: nowrap; }  /* 휴대폰은 아래 고정 바가 있어서 숨김 */
 
 /* 첫 화면: 흰 바탕에 제목, 분홍은 두 사람 뒤 면 하나에만 쓴다 */
 .hero {
@@ -181,7 +180,6 @@ tbody tr:last-child td { font-weight: 400; color: var(--ink-soft); }
 @media (min-width: 860px) {
   .foot { padding-bottom: 3rem; }
   .callbar { display: none; }
-  .top-call { display: inline; }
   .top { padding: 1rem max(2rem, calc((100vw - 68rem) / 2)); }
   .brand img { width: 88px; }
   .hero {
@@ -213,7 +211,7 @@ tbody tr:last-child td { font-weight: 400; color: var(--ink-soft); }
 section[id], details[id] { scroll-margin-top: 6rem; }
 .top-nav { display: none; }
 @media (min-width: 1000px) {
-  .top-nav { display: flex; gap: 1.75rem; margin-left: auto; margin-right: 1rem; }
+  .top-nav { display: flex; gap: 1.75rem; margin-left: auto; }
   .top-nav a { text-decoration: none; font-size: 1.05rem; padding: .5rem 0; }
   .top-nav a:hover { color: var(--sun); text-decoration: underline; text-underline-offset: .4em; }
   .quick .in { display: none; }  /* 넓은 화면은 위 메뉴와 겹쳐서 숨김 */
