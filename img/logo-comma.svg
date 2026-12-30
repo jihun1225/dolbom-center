@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 330" fill="none" stroke="#8A4460" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="돌봄,"><g transform="translate(-3 3)">
+  <path d="M187 15H48V65H187"/>
+  <path d="M118 65V100"/>
+  <path d="M14 80Q14 100 38 100H205"/>
+  <path d="M48 128H175V158H48V190H440Q468 190 468 220"/>
+  <path d="M285 105V160H419V105M285 133H419"/>
+  <path d="M345 160V190"/>
+  <rect x="285" y="228" width="134" height="60" rx="2"/>
+</g><path fill="#8A4460" stroke="none" d="M508 232a31 31 0 0 1 31 31c0 30-18 52-44 60-5 1.500-7-3-3-6 9-7 14-14 15-23a31 31 0 0 1 1-62z"/></svg>
