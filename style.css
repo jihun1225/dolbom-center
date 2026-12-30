@@ -282,7 +282,7 @@ form[id] { scroll-margin-top: 6rem; }
 .maps a { display: block; border-radius: 14px; }
 .maps svg { display: block; width: 56px; height: 56px; }
 
-/* 전화 단추의 전화기 아이콘 */
+/* 단추 앞 아이콘(전화기, 연필) */
 .tel { width: 1.25em; height: 1.25em; margin-right: .45em; vertical-align: -.25em; flex: none; }
 /* 첫 화면 단추 두 개 높이 맞춤 */
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
