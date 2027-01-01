@@ -57,7 +57,6 @@ p { margin: 0 0 1em; }
 .hero h1 { font-size: clamp(2rem, 8.2vw, 3.3rem); margin-bottom: .7em; }
 .hero-lead { font-size: 1.2rem; max-width: 30em; }
 .actions { margin-top: 1.5rem; }
-.kakao { font-size: 1rem; margin-top: 1rem; color: var(--ink); }
 .creds { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .creds li { background: var(--sun-soft); border: 1.5px solid var(--sun); border-radius: 999px; padding: .2rem .85rem; font-size: .95rem; font-weight: 700; }
 .hero-photo { margin: 3rem -1.25rem 0 1.25rem; position: relative; isolation: isolate; padding: 0 1.25rem 0 0; }
@@ -271,7 +270,8 @@ button.btn { border: 0; font-family: inherit; cursor: pointer; }
 .ask-btns .btn { margin: 0; text-align: center; justify-content: center; }
 .btn-kakao { background: #FEE500; color: #191919; }
 .btn-kakao:hover { background: #F2DA00; }
-.btn-copy { background: none; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 4px; }
+.btn-copy { grid-column: 1 / -1; background: #FDEEF2; color: var(--sun); }  /* 다른 단추와 같은 모양, 한 줄 전체 */
+.btn-copy:hover { background: #F9DFE6; }
 #ask-done { min-height: 1.75em; margin: 0; color: var(--sun); font-weight: 700; font-size: 1rem; }
 form[id] { scroll-margin-top: 6rem; }
 
